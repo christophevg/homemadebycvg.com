@@ -1,5 +1,30 @@
 makes:
 
+  ollama-stats:
+    kind: module
+    title: Ollama Stats
+    description: |
+      I was tired of refreshing the Ollama Cloud Usage Stats page. So, I created my own menubar app to show me that info. It was literally a 1 hour experiment from idea to publication.
+
+      The menu bar shows live progress bars that fill as your quota is used, with
+      the 5-hour session on top, weekly below. Simple. It does the trick.
+    github: https://github.com/christophevg/ollama-stats
+    image: /images/ollama-stats.png
+    pypi: https://pypi.org/projects/ollama-stats
+    instagram: https://www.instagram.com/p/DhkQmtZRxYj
+    when: 30 december 2026
+
+  archiku:
+    title: Archiku
+    description: |
+      With Archiku I dedicated a focused R&D period within 2Know to exploring how agentic AI workflows can fundamentally accelerate and strengthen traditional functional and architectural analysis.
+
+      Drawing on 25+ years of analysis and architecture experience, I designed and built Archiku: a structured, metamodel-driven analysis workflow that combines automated codebase investigation with multi-pass agentic review and human expert judgement. Rather than relying on ad-hoc prompts, the platform maps undocumented legacy, vendor-delivered or AI-generated systems into versioned, line-cited functional facts in days rather than weeks.
+    info: https://archiku.com
+    image: https://christophe.vg/about/images/banner/cv-archiku.png
+    instagram: https://www.instagram.com/p/DhkQRmON001
+    when: 23 november 2026
+
   dawn-of-the-agents:
     kind: writing
     title: Dawn of the Agents
